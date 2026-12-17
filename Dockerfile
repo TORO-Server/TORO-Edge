@@ -7,7 +7,7 @@
 # (QEMU の中でコンパイルしない。速く、結果も同じ)
 
 # Go は修正版に固定する (go.mod の go と toolchain と同じ版。Dependabot がダイジェストごと更新する)
-FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280 AS compile
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS compile
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
